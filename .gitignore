@@ -1,0 +1,8 @@
+# Uploaded resumes and temp files (careers flow)
+tmp-uploads/*
+!tmp-uploads/.gitkeep
+
+# Local overrides (optional)
+mail-config.local.php
+.env
+.env.local

@@ -1,0 +1,16 @@
+{
+    "name": "prolific/prolific-tech-website",
+    "autoload": {
+        "psr-4": {
+            "Prolific\\Tech\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Prolific Tech"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
